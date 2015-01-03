@@ -1,1 +1,1 @@
-Welcome to the fair-voting-server wiki!
+The code in this repository represents an API interface for a separate project:  The fair-voting-profile.  It is one of several planned interfaces for this project.  At this point a great deal of thinking has to be done about how this project will be interacted with, and who its users are.  The API will change with my understanding of that interaction, consider it **unstable**
