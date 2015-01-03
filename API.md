@@ -1,12 +1,9 @@
 
-### Add a new election, named :election
-
-     POST /election/:election
-
-### Score an election by :rule
-
-     GET /election/:election/score/:rule
-
+##Election
+### POST /election/:election
+Adds an election specified at :election
+###GET /election/:election/score/:rule
+Scores an election according to :rule
 **Response**
 
     {
@@ -21,24 +18,22 @@
         }
      }
 
-### Add a vote for to an election :election user :user
-
-     POST /election/:election/user/:user/vote
+### POST /election/:election/user/:user/vote
+Add a vote for to an election :election user :user
 
 **Request**
 
     ["a","b","c"]
 
-### Add the names of the alternatives for an election
 
-     POST /election/:election/alternatives
+### POST /election/:election/alternatives
+Add the names of the alternatives for an election
 
 **Request**
-
      ["a","b","c"]
-
-### Add a user
-     POST /user/:user
+##User
+###POST /user/:user
+Adds a user
 
 **Request**
     
@@ -48,13 +43,12 @@
         otherStuff:{}
     }
 
-### Remove a user
-    DELETE /user/:user
-### Update a user
-    PUT /user/:user
-### Get user info
-    GET /user/:user
+### DELETE /user/:user
 
+### PUT /user/:user
+
+### GET /user/:user
+  
 
 
 
